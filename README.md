@@ -7,6 +7,19 @@ A simple **Model Context Protocol (MCP)** server implemented in Python. This pro
 
 MCP provides a standard way for AI applications and tools to communicate. An MCP server exposes capabilities, while an MCP client (such as the MCP Inspector or an AI host) discovers and calls them.
 
+**Repository:** [jayamoorthi/mcpExample](https://github.com/jayamoorthi/mcpExample)
+
+**README:** [View the project documentation on GitHub](https://github.com/jayamoorthi/mcpExample/blob/main/README.md)
+
+**Source code:** [Browse all project files](https://github.com/jayamoorthi/mcpExample/tree/main)
+
+### Clone this project
+
+```powershell
+git clone https://github.com/jayamoorthi/mcpExample.git
+cd mcpExample
+```
+
 ## Project structure
 
 ```text
@@ -215,49 +228,21 @@ def get_user(user_id: str):
     return f"User profile for {user_id}"
 ```
 
-## Troubleshooting
+## Conclusion
 
-### `mcp` or `uv` is not recognized
+This project demonstrates how to build a small MCP server with Python and test it locally using MCP Inspector.
 
-Activate the virtual environment and confirm the packages were installed:
+### What we learned
 
-```powershell
-.\myenv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-mcp --help
-uv --version
-```
+- **MCP fundamentals:** How MCP clients discover and communicate with MCP servers through a standard protocol.
+- **Tools:** How to expose callable Python functions using the `@mcp.tool()` decorator.
+- **Resources:** How to create URI-based resource templates using `@mcp.resource()`.
+- **Python packaging:** How to use a virtual environment and `requirements.txt` to manage project dependencies.
+- **Local development:** How to run an MCP server directly or with the MCP CLI.
+- **Testing and debugging:** How MCP Inspector helps test tools, resources, connection status, and JSON-RPC traffic.
+- **Server extensibility:** How to expand the example with new tools and resources for real-world AI applications.
 
-You can also invoke the MCP command with:
-
-```powershell
-python -m mcp.cli.cli --help
-```
-
-### `npx` is not recognized
-
-Install Node.js LTS, open a new terminal, and verify:
-
-```powershell
-node --version
-npm --version
-npx --version
-```
-
-### Inspector cannot connect
-
-- Check that the server command is `mcp dev server.py:mcp`.
-- Confirm no firewall is blocking localhost.
-- Stop all previous server processes and start Inspector again.
-- Check the terminal output for import or dependency errors.
-
-### Import error for `MCPServer`
-
-Install the CLI-compatible MCP package:
-
-```powershell
-python -m pip install --upgrade "mcp[cli]>=2.0.0,<3.0.0"
-```
+This project is a practical foundation for creating AI agents that need access to structured tools and external capabilities. The same MCP server pattern can be extended for databases, APIs, file operations, business workflows, or local applications.
 
 ## Stop the application
 

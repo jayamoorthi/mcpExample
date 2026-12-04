@@ -48,6 +48,24 @@ The Inspector lets you:
 
 This is a practical starting point for developers exploring MCP, AI agents, tool integration, and extensible Python applications.
 
-📌 A complete setup guide, run instructions, screenshots, and troubleshooting steps are available in the project README.
+📚 GitHub Repository: https://github.com/jayamoorthi/mcpExample
+
+📖 README Guide: https://github.com/jayamoorthi/mcpExample/blob/main/README.md
+
+💻 Source Code: https://github.com/jayamoorthi/mcpExample/tree/main
+
+🎯 Conclusion — What I learned:
+
+• How MCP clients and servers communicate through a standard protocol
+• How to expose Python functions as MCP tools
+• How to create URI-based MCP resources
+• How to manage dependencies with a virtual environment and requirements file
+• How to run and debug MCP servers using the MCP CLI
+• How MCP Inspector simplifies tool and resource testing
+• How to extend the server for databases, APIs, file operations, and AI agent workflows
+
+This project was a practical first step toward building AI applications with extensible, reusable tools and capabilities.
+
+📌 A complete setup guide, run instructions, screenshots, troubleshooting steps, and project lessons are available in the README.
 
 #Python #MCP #AI #ArtificialIntelligence #AIAgents #DeveloperTools #OpenSource #SoftwareDevelopment #MachineLearning #LLM
